@@ -1,0 +1,26 @@
+{
+  "name": "dai-claude-marketplace",
+  "description": "Dai's personal Claude Code plugin marketplace",
+  "owner": {
+    "name": "Dai",
+    "url": "https://github.com/daig"
+  },
+  "plugins": [
+    {
+      "name": "relay-graphql",
+      "description": "GraphQL fundamentals and Relay client for React/TypeScript",
+      "source": {
+        "source": "github",
+        "repo": "daig/claude-relay-plugin"
+      }
+    },
+    {
+      "name": "plugin-dev",
+      "description": "Learn to develop Claude Code plugins - skills, commands, agents, hooks, MCP, LSP, and marketplaces",
+      "source": {
+        "source": "github",
+        "repo": "daig/claude-plugin-dev"
+      }
+    }
+  ]
+}
