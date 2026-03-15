@@ -4,28 +4,18 @@ Personal collection of Claude Code plugins.
 
 ## Installation
 
-Add to your Claude Code settings (`~/.claude/settings.json` or `.claude/settings.json`):
+Add the marketplace:
 
-```json
-{
-  "marketplaces": [
-    {
-      "source": "github",
-      "repo": "daig/dai-claude-marketplace"
-    }
-  ]
-}
+```
+/plugin marketplace add daig/dai-claude-marketplace
 ```
 
-Then enable plugins you want:
+Then install plugins you want:
 
-```json
-{
-  "plugins": [
-    "dai-claude-marketplace/relay-graphql",
-    "dai-claude-marketplace/plugin-dev"
-  ]
-}
+```
+/plugin install relay-graphql@dai-claude-marketplace
+/plugin install plugin-dev@dai-claude-marketplace
+/plugin install xcode-mcp@dai-claude-marketplace
 ```
 
 ## Available Plugins
